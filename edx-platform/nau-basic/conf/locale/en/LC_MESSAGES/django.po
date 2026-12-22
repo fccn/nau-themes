@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: ajuda@nau.edu.pt\n"
-"POT-Creation-Date: 2026-11-24 16:33-0500\n"
+"POT-Creation-Date: 2026-12-18 18:03+0000\n"
 "PO-Revision-Date: 2021-06-02 21:22+0000\n"
 "Last-Translator: NAU <info@nau.edu.pt>\n"
 "Language: en\n"
@@ -805,6 +805,13 @@ msgstr ""
 #. auth error (social_core InvalidEmail)
 #: nau-basic/cms/templates/force-translations.html:120
 msgid "Email couldn't be validated"
+msgstr ""
+
+#. Translators: https://github.com/fccn/nau-technical/issues/839 Third party
+#. auth error shown instead of a message with details from the provider or the
+#. request (e.g. social_core AuthFailed)
+#: nau-basic/cms/templates/force-translations.html:123
+msgid "The authentication could not be completed. Please try again."
 msgstr ""
 
 #: nau-basic/cms/templates/howitworks.html:11

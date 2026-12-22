@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: support@edunext.co\n"
-"POT-Creation-Date: 2026-11-24 16:33-0500\n"
+"POT-Creation-Date: 2026-12-18 18:03+0000\n"
 "PO-Revision-Date: 2021-03-12 12:49+0000\n"
 "Last-Translator: NAU <info@nau.edu.pt>\n"
 "Language: pt_PT\n"
@@ -885,7 +885,9 @@ msgstr ""
 #. named
 #: nau-basic/cms/templates/force-translations.html:96
 msgid "This account is already in use."
-msgstr "Esta conta do fornecedor de autenticação já está associada a outra conta NAU."
+msgstr ""
+"Esta conta do fornecedor de autenticação já está associada a outra conta "
+"NAU."
 
 #. Translators: https://github.com/fccn/nau-technical/issues/839 Third party
 #. auth error (social_core AuthForbidden)
@@ -934,6 +936,13 @@ msgstr "Não foi possível contactar o fornecedor de autenticação."
 #: nau-basic/cms/templates/force-translations.html:120
 msgid "Email couldn't be validated"
 msgstr "Não foi possível validar o email."
+
+#. Translators: https://github.com/fccn/nau-technical/issues/839 Third party
+#. auth error shown instead of a message with details from the provider or the
+#. request (e.g. social_core AuthFailed)
+#: nau-basic/cms/templates/force-translations.html:123
+msgid "The authentication could not be completed. Please try again."
+msgstr "Não foi possível concluir a autenticação. Tente novamente."
 
 #: nau-basic/cms/templates/howitworks.html:11
 msgid "Welcome"
