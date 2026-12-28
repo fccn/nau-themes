@@ -24,6 +24,15 @@ COMPREHENSIVE_THEME_DIRS = ['/edx/app/edx-themes/ecommerce/']
 DEFAULT_SITE_THEME = 'nau'
 ```
 
+The theme loads the NAU Google Tag Manager, the same container as the LMS, on every page, so it also needs
+these settings, even if empty, otherwise its pages fail to render. The `google_tag_manager_config` plugin of
+[nau-tutor-configs](https://github.com/fccn/nau-tutor-configs) sets them:
+
+```python
+NAU_GOOGLE_TAG_MANAGER_ID = 'GTM-XXXXXXX'  # empty to not load Google Tag Manager
+NAU_GOOGLE_TAG_MANAGER_ENVIRONMENT = '&gtm_auth=...&gtm_preview=...&gtm_cookies_win=x'  # can be empty
+```
+
 ## Compiling Theme Sass
 To build the NAU theme on ecommerce, you need to run this command inside the `ecommerce` container.
 

@@ -1,0 +1,9 @@
+{% load core_extras %}
+{% settings_value "NAU_GOOGLE_TAG_MANAGER_ID" as nau_gtm_id %}
+{% if nau_gtm_id %}
+  {% settings_value "NAU_GOOGLE_TAG_MANAGER_ENVIRONMENT" as nau_gtm_environment %}
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id={{ nau_gtm_id|urlencode }}{{ nau_gtm_environment }}"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+{% endif %}
